@@ -1,1 +1,1 @@
-# class-id-selectors
+2nd exercise of The Odin Project - css

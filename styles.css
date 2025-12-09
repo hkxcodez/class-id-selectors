@@ -1,0 +1,15 @@
+.odd-number {
+    background-color: rgb(249, 152, 206);
+    font-family: "verdana","DejaVu Sans",sans-serif;
+}
+
+#second-element {
+    color: rgb(54, 7, 238);
+    font-size: 36px;
+}
+
+#fourth-element {
+    background-color: rgb(160, 228, 180);
+    font-size: 24px;
+    font-weight: bold;
+}
