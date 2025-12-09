@@ -10,6 +10,9 @@
 
 #fourth-element {
     background-color: rgb(160, 228, 180);
-    font-size: 24px;
     font-weight: bold;
+}
+
+.shared-font-size {
+    font-size: 24px;
 }
